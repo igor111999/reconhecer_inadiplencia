@@ -1,0 +1,60 @@
+Date: 6/9/2025
+Time: 17:42
+Phone Number: +5533988165092
+Message: teste igor
+--------------------
+Date: 6/9/2025
+Time: 17:44
+Phone Number: +5533988165092
+Message: teste igor
+--------------------
+Date: 6/9/2025
+Time: 17:48
+Phone Number: +5533988482686
+Message: teste igor
+--------------------
+Date: 16/12/2025
+Time: 13:22
+Phone Number: +55(33)988392513
+Message: feliz aniversario
+--------------------
+Date: 4/1/2026
+Time: 14:0
+Phone Number: +55(33)988392513
+Message: Olá, esta é uma mensagem enviada instantaneamente com PyWhatKit!
+--------------------
+Date: 4/1/2026
+Time: 14:8
+Phone Number: +55(33)988392513
+Message: Olá, esta é uma mensagem enviada instantaneamente com PyWhatKit!
+--------------------
+Date: 4/1/2026
+Time: 14:12
+Phone Number: +55(33)988392513
+Message: Olá, esta é uma mensagem enviada instantaneamente com PyWhatKit!
+--------------------
+Date: 15/1/2026
+Time: 9:59
+Phone Number: +5533988392513
+Message: Olá, esta é uma mensagem enviada instantaneamente com PyWhatKit!
+--------------------
+Date: 15/1/2026
+Time: 10:5
+Phone Number: +5533988392513
+Message: Olá, esta é uma mensagem enviada instantaneamente com PyWhatKit!
+--------------------
+Date: 15/1/2026
+Time: 10:5
+Phone Number: +5533988392513
+Message: Olá, esta é uma mensagem enviada instantaneamente com PyWhatKit!
+--------------------
+Date: 15/1/2026
+Time: 17:55
+Phone Number: +5533988482686
+Message: Olá, esta é uma mensagem enviada instantaneamente com PyWhatKit!
+--------------------
+Date: 15/1/2026
+Time: 17:56
+Phone Number: +5533988482686
+Message: Olá, esta é uma mensagem enviada instantaneamente com PyWhatKit!
+--------------------

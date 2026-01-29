@@ -1,79 +1,53 @@
 import pywhatkit
-import time
-import pyautogui
-
-import pandas as pd
-from datetime import datetime, timedelta
+from mensagem import gerar_mensagens
+import smtplib
 
 
-def verificar_negativados(caminho_arquivo):
-    dias_input = input(
-        "Informe quantos dias de atraso deseja verificar "
-        "(pressione Enter para usar 30 dias): "
-    ).strip()
+'''numero = '+5533988482686'
+message = "Olá, esta é uma mensagem enviada instantaneamente com PyWhatKit!"
 
-    if dias_input == "":
-        dias_atraso = 30
-    elif dias_input.isdigit():
-        dias_atraso = int(dias_input)
-    else:
-        print("❌ Erro: informe apenas um número inteiro ou pressione Enter.")
-        return []
+try:
+    pywhatkit.sendwhatmsg_instantly(numero, message)
+    print("Mensagem enviada com sucesso!")
+except Exception as e:
+    print(f"Ocorreu um erro: {e}")
 
-    df = pd.read_excel(caminho_arquivo)
-
-    df["Ultimo pagamento"] = pd.to_datetime(
-        df["Ultimo pagamento"],
-        format="%d/%m/%Y",
-        errors="coerce"
-    )
-
-    hoje = datetime.now()
-    limite = hoje - timedelta(days=dias_atraso)
-
-    negativados = df[df["Ultimo pagamento"] < limite]
-
-    if negativados.empty:
-        print("Nenhuma pessoa negativada.")
-        return []
-
-    print(f"⚠️ Pessoas negativadas (atraso maior que {dias_atraso} dias):\n")
-
-    for _, row in negativados.iterrows():
-        dias = (hoje - row["Ultimo pagamento"]).days
-        valor = (row["Valor"] - row["Valor pago"])
-        print(
-            f"- {row['Nome']} | objeto comprado:{row['Objeto']} | Último pagamento: {row['Ultimo pagamento'].date()} | {dias} dias em atraso | valor da "
-            f"divida {valor:.2f}")
-
-    return negativados
+'''
 
 
-def enviar_mensagem_whatsapp():
-    numero = input("Para qual numero enviar o relatorio?")
-    mensagem = verificar_negativados("contatos.xlsx")
-    espera_enter = 5
-    print(mensagem)
+def gmail():
+    import smtplib
+    from email.mime.text import MIMEText
 
-    pywhatkit.open_web()
+    EMAIL = "igoropeixinho@gmail.com"
+    APP_PASSWORD = "agvr wpyt mccx yihf".replace(" ", "")
 
-    time.sleep(15)
+    msg = MIMEText("jilooo")
+    msg["Subject"] = "Teste SMTP"
+    msg["From"] = EMAIL
+    msg["To"] = "anaclaraamador06@gmail.com"
 
-    pywhatkit.sendwhatmsg_instantly(
-    phone_no=numero,
-    message=mensagem,
-    # wait_time=espera_conversa,
-    # tab_close=False,
-    # close_time=3
-    )
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+        server.login(EMAIL, APP_PASSWORD)
+        server.send_message(msg)
 
-    # print(f"⏳ Esperando {espera_enter}s antes de enviar a mensagem...")
-    # time.sleep(espera_enter)
-
-    #    print("📨 Enviando mensagem (Enter)...")
-    #   pyautogui.press("enter")
-
-    # print("✅ Mensagem enviada com sucesso!")
+    print("Email enviado!")
 
 
-enviar_mensagem_whatsapp()
+'''
+def sms():
+
+    import telnyx
+
+    telnyx.api_key = "SUA_API_KEY"
+    PROFILE_ID = "SEU_MESSAGING_PROFILE_ID"
+
+    def enviar_sms(numero, mensagem):
+        return telnyx.Message.create(
+            messaging_profile_id=PROFILE_ID,
+            to=numero,
+            text=mensagem
+        )
+
+    enviar_sms("+5511999999999", "Seu código é 123456")
+'''
